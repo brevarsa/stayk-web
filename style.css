@@ -60,8 +60,9 @@ a:hover { text-decoration-thickness: 2px; }
 /* Header */
 .site-header { border-bottom: 1px solid var(--line); }
 .site-header .container { display: flex; align-items: center; justify-content: space-between; min-height: 60px; gap: 16px; }
-.wordmark { font-weight: 750; font-size: 21px; letter-spacing: -0.02em; color: var(--text); text-decoration: none; }
+.wordmark { display: inline-flex; align-items: center; gap: 10px; font-weight: 750; font-size: 21px; letter-spacing: -0.02em; color: var(--text); text-decoration: none; }
 
+.wordmark img { display: block; border-radius: 7px; }
 .site-nav { display: flex; gap: 20px; font-size: 15px; }
 .site-nav a { color: var(--muted); text-decoration: none; }
 .site-nav a:hover { color: var(--text); text-decoration: underline; }
