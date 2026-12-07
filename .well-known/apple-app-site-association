@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["54B43XU4L9.com.brevarsa.ios"],
+        "components": [
+          { "/": "/i/*", "comment": "Group invite links open the Stayk app" }
+        ]
+      }
+    ]
+  }
+}

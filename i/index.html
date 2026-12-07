@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>You're invited to a group · Stayk</title>
+<meta name="description" content="Open your Stayk group invitation.">
+<meta name="theme-color" content="#343D46">
+<link rel="icon" href="/assets/stayk-mark-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/stayk-mark-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="/"><img src="/assets/stayk-mark-64.png" width="32" height="32" alt="">Stayk</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/#how-it-works">How it works</a>
+      <a href="/support">Support</a>
+    </nav>
+  </div>
+</header>
+<main id="content">
+<section class="section"><div class="container">
+  <h1>You're invited to a Stayk group</h1>
+  <p class="body">Someone sent you a link to join their group on Stayk. Groups use the Stayk iPhone app.</p>
+
+  <div id="has-app" hidden>
+    <h2>Already have Stayk?</h2>
+    <p class="body"><a class="btn" id="open-app" href="/">Open in Stayk</a></p>
+  </div>
+
+  <h2>Don't have the app yet?</h2>
+  <ol class="body">
+    <li>Install Apple's free <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> app. Stayk is in pre-release testing, so it's installed through TestFlight for now.</li>
+    <li>Open the <a href="https://testflight.apple.com/join/fzsqNxxH">Stayk TestFlight invitation</a> and tap Accept, then Install.</li>
+    <li>Open Stayk and sign in or create your account.</li>
+    <li>Come back to the message with your invite link and tap the link again. It will open in Stayk.</li>
+  </ol>
+
+  <div id="code-box" hidden>
+    <h2>Or enter the code</h2>
+    <p class="body">In Stayk, tap <strong>Join with an invite</strong> on the home screen and paste this code:</p>
+    <p class="body"><code id="invite-code"></code></p>
+  </div>
+
+  <p class="body">Each invite link works once, for one person, and expires after 7 days. If yours has expired or was already used, ask the person who sent it for a new one.</p>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>BREVARSA LLC · Sheridan, Wyoming</p>
+    <nav aria-label="Legal">
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/support">Support</a>
+      <a href="/delete-account">Delete your account</a>
+    </nav>
+    <p><a href="mailto:support@stayk.app">support@stayk.app</a></p>
+  </div>
+</footer>
+<script>
+// The code arrives as /i/#<code> (from 404.html) and never leaves this page.
+(function () {
+  var code = (location.hash || "").replace(/^#/, "").toLowerCase();
+  if (!/^[0-9a-f]{32}$/.test(code)) return;
+  document.getElementById("invite-code").textContent = code;
+  document.getElementById("code-box").hidden = false;
+  document.getElementById("open-app").href = "stayk://i/" + code;
+  document.getElementById("has-app").hidden = false;
+})();
+</script>
+</body>
+</html>

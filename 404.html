@@ -10,6 +10,15 @@
 <link rel="icon" href="/assets/stayk-mark-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<meta name="referrer" content="no-referrer">
+<script>
+// Invite links (stayk.app/i/<code>) have no page of their own on GitHub Pages:
+// send them to the invite page, keeping the code in the fragment (never sent to a server).
+(function () {
+  var m = location.pathname.match(/^\/i\/([0-9A-Fa-f]{32})\/?$/);
+  if (m) location.replace("/i/#" + m[1].toLowerCase());
+})();
+</script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
