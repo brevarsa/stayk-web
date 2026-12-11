@@ -77,10 +77,9 @@ a:hover { text-decoration-thickness: 2px; }
 .text-link { font-size: 17px; }
 
 .proof { background: var(--panel-bg); color: var(--panel-text); margin: 40px 0 0; }
-.proof .container { padding-top: 56px; padding-bottom: 56px; }
-.proof p { margin: 0; font-size: clamp(22px, 4vw, 34px); line-height: 1.35; letter-spacing: -0.01em; }
-.proof strong { display: block; color: var(--panel-accent); font-size: clamp(44px, 10vw, 84px); line-height: 1.05; letter-spacing: -0.03em; margin-top: 6px; }
-.proof p + p { margin-top: 36px; }
+.proof .container { padding-top: 48px; padding-bottom: 48px; display: grid; gap: 28px; }
+.proof p { margin: 0; font-size: 19px; line-height: 1.35; letter-spacing: -0.01em; }
+.proof strong { display: block; color: var(--panel-accent); font-size: clamp(32px, 4vw, 42px); line-height: 1.1; letter-spacing: -0.02em; margin-top: 4px; }
 
 .section { padding: 64px 0; }
 .section + .section { border-top: 1px solid var(--line); }
@@ -116,6 +115,7 @@ a:hover { text-decoration-thickness: 2px; }
 @media (min-width: 760px) {
   .hero { padding: 96px 0 56px; }
   .steps { grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .proof .container { grid-template-columns: repeat(3, 1fr); gap: 40px; }
   .section { padding: 88px 0; }
   .doc { padding: 72px 0 96px; }
 }
